@@ -1,14 +1,7 @@
 import {Button, Dialog, Flex, Stack, Text} from '@sanity/ui'
 import {type ReactElement, useEffect, useMemo, useState} from 'react'
-import {
-  MemberField,
-  type ObjectInputProps,
-  PatchEvent,
-  set,
-  setIfMissing,
-  unset,
-  useClient,
-} from 'sanity'
+import {type ObjectInputProps, PatchEvent, set, setIfMissing, unset, useClient} from 'sanity'
+import {MemberField} from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy'
 
 import {
   AB_CLONE_MODE_OPTION,
